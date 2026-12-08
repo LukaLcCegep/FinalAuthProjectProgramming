@@ -50,14 +50,6 @@ This ESP32-S3 project is a 4-digit PIN authentication system: the user types a c
 
 ## 6. Working Project Demo Video
 
-> Record a short **30–60 second** working video showing:
-> 1. Power-up prompt on the bright 5 V LCD (RGB Blue = Ready)
-> 2. Incorrect PIN (Red LED + LCD `"Access Denied!"`)
-> 3. Correct PIN (Green LED + LCD `"Access Granted!"` + MPU-6050 Accel, Gyro, and Temp readings on LCD & Serial Monitor)
-> 4. Clean reset back to `"Enter Key Code:"`
->
-> **How to add your video:** Either drag-and-drop a short `.mp4` (≤ 10 MB) straight into the GitHub `README.md` editor, OR upload it to your **Cégep OneDrive** (set sharing to *"People in Cégep Heritage College with the link can view"*) / **Unlisted YouTube** and paste the link below:
-
 - **Demo Video Link:** [`(https://youtube.com/shorts/ExhydTSNx-w?si=Aoq1pgJSnU-RmHFl)
 
 ---
