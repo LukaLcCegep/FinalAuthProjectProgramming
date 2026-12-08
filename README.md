@@ -58,7 +58,7 @@ This ESP32-S3 project is a 4-digit PIN authentication system: the user types a c
 >
 > **How to add your video:** Either drag-and-drop a short `.mp4` (≤ 10 MB) straight into the GitHub `README.md` editor, OR upload it to your **Cégep OneDrive** (set sharing to *"People in Cégep Heritage College with the link can view"*) / **Unlisted YouTube** and paste the link below:
 
-- **Demo Video Link:** [`[Paste video link here (set permission properly)]`](https://youtube.com/shorts/ExhydTSNx-w?si=Aoq1pgJSnU-RmHFl)
+- **Demo Video Link:** [`(https://youtube.com/shorts/ExhydTSNx-w?si=Aoq1pgJSnU-RmHFl)
 
 ---
 
