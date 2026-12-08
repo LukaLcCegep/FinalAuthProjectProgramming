@@ -44,9 +44,7 @@ This ESP32-S3 project is a 4-digit PIN authentication system: the user types a c
 
 ## 5. Circuit Photo
 
-> Upload a clear, well-lit photo of your wired breadboard (showing the ESP32-S3, 2N7000 level shifter, LCD1602, MPU-6050, RGB LED, and Keypad) into an `images/` folder in your repo and update the filename below.
-
-![Working Breadboard Circuit](images/circuit.jpg)
+![Working Breadboard Circuit](Image (1).jpeg)
 
 ---
 
