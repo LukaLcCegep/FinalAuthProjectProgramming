@@ -44,7 +44,7 @@ This ESP32-S3 project is a 4-digit PIN authentication system: the user types a c
 
 ## 5. Circuit Photo
 
-![Working Breadboard Circuit](Image (1).jpeg)
+![Working Breadboard Circuit](Image.jpeg)
 
 ---
 
